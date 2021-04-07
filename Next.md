@@ -1,5 +1,3 @@
-* Flatten (dot notation arrays)
-
 * Using another method name other than settings()
 
 You can use another name (other than settings), you can do by defining a $settingsName property. This will forward calls to the method (such as configurations()) to the settings() method.
